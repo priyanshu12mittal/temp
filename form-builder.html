@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Builder</title>
+    <link rel="stylesheet" href="form-builder.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Form Builder</h1>
+
+      <button onclick="addField('text')">Add Text Field</button>
+      <button onclick="addField('dropdown')">Add Dropdown</button>
+      <button onclick="addField('checkbox')">Add Checkbox</button>
+
+      <div id="form-area"></div>
+      <button onclick="saveForm()">Save Form</button>
+      <button onclick="goToPreview()">Preview</button>
+      <button onclick="clearForm()">Clear Form</button>
+    </div>
+    <script src="form-builder.js"></script>
+  </body>
+</html>
